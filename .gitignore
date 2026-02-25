@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+*.local
+__pycache__/
+*.pyc
+*.pyo
+*.db
+venv/
+.venv/
+backend/static/audio/*.mp3
+backend/static/audio/*.wav
+.DS_Store
+Thumbs.db
+*.log
+install_node.ps1
+nul
